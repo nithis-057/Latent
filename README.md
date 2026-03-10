@@ -1,3 +1,5 @@
+
+
 so I've built a Quant Agent which basically consists of three Agents 
 one is for scouting,other is for analysing and the last is to check whether the trade is profitable or not 
 
@@ -14,3 +16,4 @@ note: data used here is mock data only
 here is a quick demo of what it does as of now 
 
 
+https://github.com/user-attachments/assets/4d10b47c-5d65-4c3d-b734-38730368b918
