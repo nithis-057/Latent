@@ -1,0 +1,4 @@
+crewai[tools]
+ccxt
+python-dotenv
+colorlog

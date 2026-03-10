@@ -1,0 +1,20 @@
+SYMBOL = "BTC/USDT"
+
+EXCHANGES = ["binance", "coinbase"]
+
+TRADE_SIZE = 0.01
+
+FEES = {
+    "binance": 0.001,
+    "coinbase": 0.005,
+}
+
+SLIPPAGE = 0.0005
+
+MIN_PROFIT_THRESHOLD = 5.00
+
+SCAN_INTERVAL = 3
+
+STARTING_BALANCE = 10_000.00
+
+MIN_VOLUME = 100.0
